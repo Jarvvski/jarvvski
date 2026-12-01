@@ -1,6 +1,6 @@
 ## Hi! I'm Jarvis 👋
 
-Backend and platform engineer at [Ameba](https://ameba.ai) ([@amebaai](https://github.com/amebaai)), building developer tools and infrastructure for AI agents. I work across Rust, Go, Kotlin, cloud, and containers, with a soft spot for systems that make complex work feel simple.
+Platform engineer at [Omnea](https://omnea.co) ([@omnea-digital](https://github.com/omnea-digital)). I work across Rust, Go, Kotlin, cloud, and containers, with a soft spot for systems that make complex work feel simple.
 
 ### What I'm working on
 
@@ -35,8 +35,7 @@ Backend and platform engineer at [Ameba](https://ameba.ai) ([@amebaai](https://g
 <td>find me</td>
 <td>
 <a href="https://www.linkedin.com/in/jarvvski/"><img alt="LinkedIn: Adam Jarvis" src="https://img.shields.io/badge/LinkedIn-Adam%20Jarvis-0A66C2?style=flat-square&logo=linkedin&logoColor=fff"></a>
-<a href="https://github.com/amebaai"><img alt="Ameba on GitHub" src="https://img.shields.io/badge/Ameba-amebaai-181717?style=flat-square&logo=github&logoColor=fff"></a>
-<a href="mailto:adam@jarvis.gg"><img alt="Email Adam" src="https://img.shields.io/badge/Email-adam[at]jarvis[dot]gg-696969?style=flat-square&logo=maildotru&logoColor=fff"></a>
+<a href="https://github.com/omnea-digital"><img alt="Omnea on GitHub" src="https://img.shields.io/badge/Omnea-omnea--digital-181717?style=flat-square&logo=github&logoColor=fff"></a>
 </td>
 </tr>
 </table>
